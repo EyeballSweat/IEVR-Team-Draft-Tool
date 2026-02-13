@@ -1,0 +1,12 @@
+[
+  {
+    "id": "endou_mamoru",
+    "name": "Endou Mamoru",
+    "image": "images/endou.png",
+    "element": "Earth",
+    "position": "GK",
+    "team": "Raimon",
+    "is_scout": false,
+    "debut_game": "Inazuma Eleven"
+  }
+]

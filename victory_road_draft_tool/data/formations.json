@@ -1,0 +1,145 @@
+[
+  {
+    "id": "4-4-2-Diamond",
+    "name": "4-4-2 Diamond",
+    "slots": [
+      { "label": "GK", "allowed_positions": ["GK"] },
+      { "label": "DF1", "allowed_positions": ["DF"] },
+      { "label": "DF2", "allowed_positions": ["DF"] },
+      { "label": "DF3", "allowed_positions": ["DF"] },
+      { "label": "DF4", "allowed_positions": ["DF"] },
+      { "label": "MF1", "allowed_positions": ["MF"] },
+      { "label": "MF2", "allowed_positions": ["MF"] },
+      { "label": "MF3", "allowed_positions": ["MF"] },
+      { "label": "MF4", "allowed_positions": ["MF"] },
+      { "label": "FW1", "allowed_positions": ["FW"] },
+      { "label": "FW2", "allowed_positions": ["FW"] }
+    ]
+  },
+
+  {
+    "id": "4-4-2-Box",
+    "name": "4-4-2 Box",
+    "slots": [
+      { "label": "GK", "allowed_positions": ["GK"] },
+      { "label": "DF1", "allowed_positions": ["DF"] },
+      { "label": "DF2", "allowed_positions": ["DF"] },
+      { "label": "DF3", "allowed_positions": ["DF"] },
+      { "label": "DF4", "allowed_positions": ["DF"] },
+      { "label": "MF1", "allowed_positions": ["MF"] },
+      { "label": "MF2", "allowed_positions": ["MF"] },
+      { "label": "MF3", "allowed_positions": ["MF"] },
+      { "label": "MF4", "allowed_positions": ["MF"] },
+      { "label": "FW1", "allowed_positions": ["FW"] },
+      { "label": "FW2", "allowed_positions": ["FW"] }
+    ]
+  },
+
+  {
+    "id": "3-5-2-Freedom",
+    "name": "3-5-2 Freedom",
+    "slots": [
+      { "label": "GK", "allowed_positions": ["GK"] },
+      { "label": "DF1", "allowed_positions": ["DF"] },
+      { "label": "DF2", "allowed_positions": ["DF"] },
+      { "label": "DF3", "allowed_positions": ["DF"] },
+      { "label": "MF1", "allowed_positions": ["MF"] },
+      { "label": "MF2", "allowed_positions": ["MF"] },
+      { "label": "MF3", "allowed_positions": ["MF"] },
+      { "label": "MF4", "allowed_positions": ["MF"] },
+      { "label": "MF5", "allowed_positions": ["MF"] },
+      { "label": "FW1", "allowed_positions": ["FW"] },
+      { "label": "FW2", "allowed_positions": ["FW"] }
+    ]
+  },
+  
+  {
+    "id": "4-3-3-Triangle",
+    "name": "4-3-3 Triangle",
+    "slots": [
+      { "label": "GK", "allowed_positions": ["GK"] },
+      { "label": "DF1", "allowed_positions": ["DF"] },
+      { "label": "DF2", "allowed_positions": ["DF"] },
+      { "label": "DF3", "allowed_positions": ["DF"] },
+      { "label": "DF4", "allowed_positions": ["DF"] },
+      { "label": "MF1", "allowed_positions": ["MF"] },
+      { "label": "MF2", "allowed_positions": ["MF"] },
+      { "label": "MF3", "allowed_positions": ["MF"] },
+      { "label": "FW1", "allowed_positions": ["FW"] },
+      { "label": "FW2", "allowed_positions": ["FW"] },
+      { "label": "FW3", "allowed_positions": ["FW"] }
+    ]
+  },
+  
+  {
+    "id": "4-3-3-Delta",
+    "name": "4-3-3 Delta",
+    "slots": [
+      { "label": "GK", "allowed_positions": ["GK"] },
+      { "label": "DF1", "allowed_positions": ["DF"] },
+      { "label": "DF2", "allowed_positions": ["DF"] },
+      { "label": "DF3", "allowed_positions": ["DF"] },
+      { "label": "DF4", "allowed_positions": ["DF"] },
+      { "label": "MF1", "allowed_positions": ["MF"] },
+      { "label": "MF2", "allowed_positions": ["MF"] },
+      { "label": "MF3", "allowed_positions": ["MF"] },
+      { "label": "FW1", "allowed_positions": ["FW"] },
+      { "label": "FW2", "allowed_positions": ["FW"] },
+      { "label": "FW3", "allowed_positions": ["FW"] }
+    ]
+  },
+  
+  {
+    "id": "4-5-1-Balanced",
+    "name": "4-5-1 Balanced",
+    "slots": [
+      { "label": "GK", "allowed_positions": ["GK"] },
+      { "label": "DF1", "allowed_positions": ["DF"] },
+      { "label": "DF2", "allowed_positions": ["DF"] },
+      { "label": "DF3", "allowed_positions": ["DF"] },
+      { "label": "DF4", "allowed_positions": ["DF"] },
+      { "label": "MF1", "allowed_positions": ["MF"] },
+      { "label": "MF2", "allowed_positions": ["MF"] },
+      { "label": "MF3", "allowed_positions": ["MF"] },
+      { "label": "MF4", "allowed_positions": ["MF"] },
+      { "label": "MF5", "allowed_positions": ["MF"] },
+      { "label": "FW1", "allowed_positions": ["FW"] }
+    ]
+  },
+  
+  {
+    "id": "3-6-1-Hexa",
+    "name": "3-6-1 Hexa",
+    "slots": [
+      { "label": "GK", "allowed_positions": ["GK"] },
+      { "label": "DF1", "allowed_positions": ["DF"] },
+      { "label": "DF2", "allowed_positions": ["DF"] },
+      { "label": "DF3", "allowed_positions": ["DF"] },
+      { "label": "MF1", "allowed_positions": ["MF"] },
+      { "label": "MF2", "allowed_positions": ["MF"] },
+      { "label": "MF3", "allowed_positions": ["MF"] },
+      { "label": "MF4", "allowed_positions": ["MF"] },
+      { "label": "MF5", "allowed_positions": ["MF"] },
+      { "label": "MF6", "allowed_positions": ["MF"] },
+      { "label": "FW1", "allowed_positions": ["FW"] }
+    ]
+  },
+  
+  {
+    "id": "5-4-1-Double-Volante",
+    "name": "5-4-1 Double Volante",
+    "slots": [
+      { "label": "GK", "allowed_positions": ["GK"] },
+      { "label": "DF1", "allowed_positions": ["DF"] },
+      { "label": "DF2", "allowed_positions": ["DF"] },
+      { "label": "DF3", "allowed_positions": ["DF"] },
+      { "label": "DF4", "allowed_positions": ["DF"] },
+      { "label": "DF5", "allowed_positions": ["DF"] },
+      { "label": "MF1", "allowed_positions": ["MF"] },
+      { "label": "MF2", "allowed_positions": ["MF"] },
+      { "label": "MF3", "allowed_positions": ["MF"] },
+      { "label": "MF4", "allowed_positions": ["MF"] },
+      { "label": "FW1", "allowed_positions": ["FW"] }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "endou_mamoru",
+    "name_sub": "Endou Mamoru",
+	"name_dub": "Mark Evans",
+    "image": "images/endou.png",
+    "element": "Earth",
+    "position": "GK",
+    "team": "Raimon",
+    "is_scout": false,
+    "debut_game": "Inazuma Eleven"
+  }
+]
